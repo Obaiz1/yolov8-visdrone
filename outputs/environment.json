@@ -1,0 +1,25 @@
+{
+  "captured_at": "2026-12-20T22:39:46+05:00",
+  "python": "3.12.15",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "12th Gen Intel(R) Core(TM) i5-1235U",
+  "cpu_count_logical": 12,
+  "in_colab": false,
+  "packages": {
+    "torch": "2.16.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "ultralytics": "8.4.250",
+    "cv2": "5.1.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "pycocotools": "installed",
+    "yaml": "6.0.5",
+    "PIL": "13.0.0"
+  },
+  "torch_threads": 10,
+  "cuda_available": false,
+  "cuda_version": null,
+  "gpu": null
+}

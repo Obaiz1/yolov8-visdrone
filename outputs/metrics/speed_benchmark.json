@@ -1,0 +1,111 @@
+{
+  "measured_at": "2026-12-20T22:31:57+05:00",
+  "images": 200,
+  "image_list": "outputs/manifests/speed_benchmark.txt",
+  "rounds": 2,
+  "warmup_images": 10,
+  "torch_threads": 8,
+  "settings": {
+    "imgsz": 640,
+    "batch": 1,
+    "device": "cpu",
+    "half": false,
+    "conf": 0.25,
+    "iou": 0.7,
+    "max_det": 500
+  },
+  "definition": "inference = model forward pass only; end_to_end = preprocess + inference + postprocess(NMS); image decoding and model loading excluded; FPS = 1000 / mean ms",
+  "models": {
+    "baseline": {
+      "weights": "models/yolov8n.pt",
+      "weights_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+      "measurements": 400,
+      "inference_ms": {
+        "mean": 83.02323425003578,
+        "median": 82.33490000020538,
+        "p95": 98.76092500026061,
+        "std": 9.378298570422572
+      },
+      "preprocess_ms": {
+        "mean": 3.1260355000176787,
+        "median": 2.983949999361357,
+        "p95": 4.402794999532488,
+        "std": 0.6534574831517281
+      },
+      "postprocess_ms": {
+        "mean": 1.834382000010919,
+        "median": 1.8487000006643939,
+        "p95": 2.9614250012855337,
+        "std": 0.7072250512210748
+      },
+      "end_to_end_ms": {
+        "mean": 87.98365175006438,
+        "median": 87.21199999945384,
+        "p95": 104.33544499974232,
+        "std": 9.78482532601752
+      },
+      "inference_mean_ms": 83.02323425003578,
+      "fps_inference": 12.044821055613946,
+      "end_to_end_mean_ms": 87.98365175006438,
+      "fps_end_to_end": 11.365747841891187
+    },
+    "fine_tuned": {
+      "weights": "outputs/training/weights/best.pt",
+      "weights_sha256": "723e71069a062ea6f830b2253654260f48a82dc1b203c2e3f162387095b6b9e4",
+      "measurements": 400,
+      "inference_ms": {
+        "mean": 78.946907250006,
+        "median": 76.04964999882213,
+        "p95": 99.01017999982285,
+        "std": 11.855214073208423
+      },
+      "preprocess_ms": {
+        "mean": 3.064176749971921,
+        "median": 2.91060000017751,
+        "p95": 4.250535000119271,
+        "std": 0.7570656797379445
+      },
+      "postprocess_ms": {
+        "mean": 1.990612999984478,
+        "median": 1.9083500001215725,
+        "p95": 3.067374999864109,
+        "std": 0.5688959094543301
+      },
+      "end_to_end_ms": {
+        "mean": 84.0016969999624,
+        "median": 81.02109999981622,
+        "p95": 104.2845349988056,
+        "std": 12.421279635201465
+      },
+      "inference_mean_ms": 78.946907250006,
+      "fps_inference": 12.666740659431264,
+      "end_to_end_mean_ms": 84.0016969999624,
+      "fps_end_to_end": 11.904521405090751
+    }
+  },
+  "environment": {
+    "captured_at": "2026-12-20T22:31:57+05:00",
+    "python": "3.12.15",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "12th Gen Intel(R) Core(TM) i5-1235U",
+    "cpu_count_logical": 12,
+    "in_colab": false,
+    "packages": {
+      "torch": "2.16.0+cpu",
+      "torchvision": "0.29.2+cpu",
+      "ultralytics": "8.4.250",
+      "cv2": "5.1.0",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "matplotlib": "3.11.2",
+      "pycocotools": "installed",
+      "yaml": "6.0.5",
+      "PIL": "13.0.0"
+    },
+    "torch_threads": 8,
+    "cuda_available": false,
+    "cuda_version": null,
+    "gpu": null
+  }
+}

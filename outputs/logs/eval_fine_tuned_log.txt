@@ -1,0 +1,14 @@
+[2026-12-20T22:11:33+05:00] fine_tuned: loading outputs/training/weights/best.pt
+  model classes: 10; mapped to shared taxonomy: {'pedestrian': 'person', 'people': 'person', 'bicycle': 'bicycle', 'car': 'car', 'truck': 'truck', 'bus': 'bus', 'motor': 'motorcycle'}
+  predicted 200/1610 images (19s)
+  predicted 400/1610 images (36s)
+  predicted 600/1610 images (55s)
+  predicted 800/1610 images (73s)
+  predicted 1000/1610 images (90s)
+  predicted 1200/1610 images (107s)
+  predicted 1400/1610 images (127s)
+  predicted 1600/1610 images (146s)
+  predicted 1610/1610 images (147s)
+  COCOeval (all images) done in 312s: mAP50=0.2156 mAP50-95=0.1210
+  operating point: P=0.7168 R=0.2588 TP=17653 FP=6974 FN=50549 | COCOeval cross-check OK ({'TP': 17653, 'FP': 6974, 'GT': 68202})
+  saved outputs/metrics/fine_tuned.json

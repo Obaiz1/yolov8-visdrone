@@ -1,0 +1,19 @@
+# VisDrone2019-DET in YOLO format: 10 classes (YOLO id = official VisDrone category id - 1).
+# Portable copy. src/prepare_dataset.py writes the runtime file <data_root>/yolo/data.yaml with an
+# absolute 'path'; train.py and evaluate.py use that runtime file automatically.
+# train/val/test .txt files list the images of outputs/manifests/{train,val,test}.txt.
+path: datasets/VisDrone/yolo
+train: train.txt
+val: val.txt
+test: test.txt
+names:
+  0: pedestrian
+  1: people
+  2: bicycle
+  3: car
+  4: van
+  5: truck
+  6: tricycle
+  7: awning-tricycle
+  8: bus
+  9: motor

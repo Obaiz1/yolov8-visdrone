@@ -1,0 +1,48 @@
+{
+  "warning": "Supplemental 10-class evaluation of the fine-tuned model only (Ultralytics validator, YOLO labels: ignored regions/'others' simply removed, no ignore handling, batch=16 rectangular batches). NOT comparable with the 6-class shared-taxonomy comparison or with the COCO baseline.",
+  "evaluated_at": "2026-12-20T22:30:12+05:00",
+  "weights_sha256": "723e71069a062ea6f830b2253654260f48a82dc1b203c2e3f162387095b6b9e4",
+  "test_manifest": "outputs/manifests/test.txt",
+  "precision_mean": 0.25407023677829654,
+  "recall_mean": 0.2033192770903182,
+  "mAP50": 0.15787610422097625,
+  "mAP50_95": 0.08730807588429038,
+  "per_class_AP50_95": {
+    "pedestrian": {
+      "AP50_95": 0.046322271287896954
+    },
+    "people": {
+      "AP50_95": 0.01740927119775889
+    },
+    "bicycle": {
+      "AP50_95": 0.010748612955433967
+    },
+    "car": {
+      "AP50_95": 0.2977782518813653
+    },
+    "van": {
+      "AP50_95": 0.09703997732435371
+    },
+    "truck": {
+      "AP50_95": 0.0806318765940138
+    },
+    "tricycle": {
+      "AP50_95": 0.016475128725388817
+    },
+    "awning-tricycle": {
+      "AP50_95": 0.01838627801611139
+    },
+    "bus": {
+      "AP50_95": 0.24916187116757285
+    },
+    "motor": {
+      "AP50_95": 0.03912721969300831
+    }
+  },
+  "ultralytics_speed_ms": {
+    "preprocess": 0.7020763975125863,
+    "inference": 64.01372838509188,
+    "loss": 0.00014186335641887873,
+    "postprocess": 17.780551677015236
+  }
+}

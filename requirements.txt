@@ -1,0 +1,27 @@
+# Versions actually installed and tested for this project (Windows 11, Python 3.12.15, CPU only).
+# PyTorch: on a CPU-only machine install the CPU wheels first:
+#   pip install torch==2.16.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+# On Google Colab keep the preinstalled CUDA build of torch/torchvision and install the rest:
+#   pip install -r requirements.txt --no-deps   (or simply: pip install ultralytics==8.4.250 pycocotools ...)
+torch==2.16.0
+torchvision==0.29.2
+ultralytics==8.4.250
+ultralytics-thop==2.2.6
+opencv-python==5.1.0.95
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+pycocotools==2.0.11
+PyYAML==6.0.5
+pillow==13.0.0
+requests==2.34.2
+psutil==7.2.2
+imageio-ffmpeg==0.8.2
+pytest==9.2.0
+# notebook execution and report building
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
+pypdf==7.4.2
+Markdown==3.11.4
+python-docx==1.2.0

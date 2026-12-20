@@ -1,0 +1,34 @@
+# Data, environments and caches (never commit the VisDrone dataset or downloaded archives)
+datasets/
+*.zip
+# the submission ZIP is rebuilt by verify_submission.py from the files in this repository (not versioned)
+submission/
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.cache
+
+# Downloaded third-party checkpoint (re-downloaded automatically from the official Ultralytics assets)
+models/
+
+# Raw Ultralytics run folders (the important files are copied to outputs/training/)
+runs/
+outputs/ultralytics_runs/
+outputs/smoke_test/
+
+# Secrets / local settings
+.env
+*.token
+kaggle.json
+.claude/
+
+# Temporary / OS files
+*.tmp
+*_raw_mp4v.mp4
+.DS_Store
+Thumbs.db
+report/_build/

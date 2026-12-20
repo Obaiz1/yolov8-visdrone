@@ -1,0 +1,6 @@
+  round 1/2: baseline
+  round 1/2: fine_tuned
+  round 2/2: fine_tuned
+  round 2/2: baseline
+baseline: inference 83.0 ms (p50 82.3, p95 98.8) -> 12.0 FPS | end-to-end 88.0 ms -> 11.4 FPS
+fine_tuned: inference 78.9 ms (p50 76.0, p95 99.0) -> 12.7 FPS | end-to-end 84.0 ms -> 11.9 FPS

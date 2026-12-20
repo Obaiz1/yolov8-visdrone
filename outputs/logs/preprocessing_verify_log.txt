@@ -1,0 +1,14 @@
+[2026-12-20T22:39:58+05:00] prepare_dataset: data root = <DATA_ROOT>
+  VisDrone2019-DET-train: using partial extraction from the official archive (.partial_subset.json)
+  [train] image/annotation pairs: 6471 (partial extraction: index from official archive)
+  [val] image/annotation pairs: 548
+  [test] image/annotation pairs: 1610
+Official split overlap check: {'train-val': {'same_file_name': 0, 'identical_content_crc32_size': 0, 'shared_sequence_ids': 24}, 'train-test': {'same_file_name': 0, 'identical_content_crc32_size': 0, 'shared_sequence_ids': 0}, 'val-test': {'same_file_name': 0, 'identical_content_crc32_size': 0, 'shared_sequence_ids': 0}}
+  subset train: 1000 of 6471 image/annotation pairs
+  subset val: 548 of 548 image/annotation pairs
+  subset test: 1610 of 1610 image/annotation pairs
+  partial extraction matches the seeded training selection exactly
+Decoding and fingerprinting the selected images ...
+  all selected images decode correctly
+Crowded threshold (test, q0.75): >= 57 objects -> 410 images
+Visual samples: ['9999938_00000_d_0000516.jpg', '9999952_00000_d_0000067.jpg', '9999952_00000_d_0000052.jpg', '9999938_00000_d_0000288.jpg', '9999979_00000_d_0000008.jpg', '9999938_00000_d_0000373.jpg']

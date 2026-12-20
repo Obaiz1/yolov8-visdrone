@@ -1,0 +1,14 @@
+﻿[2026-12-20T20:40:51+05:00] baseline: loading models/yolov8n.pt
+  model classes: 80; mapped to shared taxonomy: {'person': 'person', 'bicycle': 'bicycle', 'car': 'car', 'truck': 'truck', 'bus': 'bus', 'motorcycle': 'motorcycle'}
+  predicted 200/1610 images (53s)
+  predicted 400/1610 images (95s)
+  predicted 600/1610 images (136s)
+  predicted 800/1610 images (179s)
+  predicted 1000/1610 images (221s)
+  predicted 1200/1610 images (266s)
+  predicted 1400/1610 images (316s)
+  predicted 1600/1610 images (363s)
+  predicted 1610/1610 images (365s)
+  COCOeval (all images) done in 290s: mAP50=0.0610 mAP50-95=0.0330
+  operating point: P=0.7274 R=0.0694 TP=4734 FP=1774 FN=63468 | COCOeval cross-check OK ({'TP': 4734, 'FP': 1774, 'GT': 68202})
+  saved outputs/metrics/baseline.json

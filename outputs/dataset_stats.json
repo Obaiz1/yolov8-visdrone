@@ -1,0 +1,497 @@
+{
+  "generated_at": "2026-12-20T22:42:20+05:00",
+  "dataset": "VisDrone2019-DET (official train / val / test-dev splits)",
+  "seed": 42,
+  "subset_policy": {
+    "train": 1000,
+    "val": "all",
+    "test": "all"
+  },
+  "archives": {
+    "VisDrone2019-DET-train.zip": {
+      "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-train.zip",
+      "note": "partial range extraction (CRC32-verified)"
+    },
+    "VisDrone2019-DET-val.zip": {
+      "bytes": 81638851,
+      "sha256": "abeea063037e5d20398837deb11084e652402a34ddf4f207bdf541a6f2a35ef9",
+      "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-val.zip"
+    },
+    "VisDrone2019-DET-test-dev.zip": {
+      "bytes": 311251787,
+      "sha256": "b28a94b06dfd9e36ce77ff8155fb82b9d2c030f198a76105933bd56c6ea6a68d",
+      "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-test-dev.zip"
+    }
+  },
+  "official_split_pairs": {
+    "train": 6471,
+    "val": 548,
+    "test": 1610
+  },
+  "official_split_problems": {
+    "train": {
+      "images_without_annotation": 0,
+      "annotations_without_image": 0,
+      "malformed_annotation_lines": 0
+    },
+    "val": {
+      "images_without_annotation": 0,
+      "annotations_without_image": 0,
+      "malformed_annotation_lines": 0
+    },
+    "test": {
+      "images_without_annotation": 0,
+      "annotations_without_image": 0,
+      "malformed_annotation_lines": 0
+    }
+  },
+  "official_split_overlap": {
+    "train-val": {
+      "same_file_name": 0,
+      "identical_content_crc32_size": 0,
+      "shared_sequence_ids": 24
+    },
+    "train-test": {
+      "same_file_name": 0,
+      "identical_content_crc32_size": 0,
+      "shared_sequence_ids": 0
+    },
+    "val-test": {
+      "same_file_name": 0,
+      "identical_content_crc32_size": 0,
+      "shared_sequence_ids": 0
+    }
+  },
+  "manifests": {
+    "train": {
+      "file": "outputs/manifests/train.txt",
+      "images": 1000,
+      "sha256": "18ec2e4204fffe00e769688336e3f30b09e382ef01dbf853bdd0524f2d523c57",
+      "official_split": "VisDrone2019-DET-train"
+    },
+    "val": {
+      "file": "outputs/manifests/val.txt",
+      "images": 548,
+      "sha256": "d546ef6e1e3e86d53f7d43f7edc719a061c36329cf92853ee120f9f37519f302",
+      "official_split": "VisDrone2019-DET-val"
+    },
+    "test": {
+      "file": "outputs/manifests/test.txt",
+      "images": 1610,
+      "sha256": "9e43d433c90cba453e7692e8b8bd946be8cff5c58ea2ac60bba6e1a8a48af13d",
+      "official_split": "VisDrone2019-DET-test-dev"
+    }
+  },
+  "selected": {
+    "train": {
+      "images": 1000,
+      "images_without_valid_objects": 0,
+      "valid_objects_total": 54051,
+      "valid_objects_by_class": {
+        "pedestrian": 11920,
+        "people": 4287,
+        "bicycle": 1749,
+        "car": 23316,
+        "van": 3822,
+        "truck": 2079,
+        "tricycle": 786,
+        "awning-tricycle": 481,
+        "bus": 761,
+        "motor": 4850
+      },
+      "annotation_rows_by_kind": {
+        "ignored_region": 1308,
+        "others": 252,
+        "valid": 54051
+      },
+      "boxes_dropped_degenerate": 0,
+      "truncation_counts_valid": {
+        "0": 51928,
+        "1": 2123
+      },
+      "occlusion_counts_valid": {
+        "0": 26128,
+        "1": 22812,
+        "2": 5111
+      },
+      "small_objects_valid": 32212,
+      "small_object_fraction_valid": 0.596,
+      "shared_class_objects": {
+        "person": 16207,
+        "bicycle": 1749,
+        "car": 23316,
+        "truck": 2079,
+        "bus": 761,
+        "motorcycle": 4850
+      },
+      "shared_class_small_objects": {
+        "person": 13573,
+        "bicycle": 1209,
+        "car": 10880,
+        "truck": 580,
+        "bus": 196,
+        "motorcycle": 3688
+      },
+      "objects_per_image": {
+        "mean": 54.05,
+        "median": 43.0,
+        "max": 370,
+        "q25": 25.75,
+        "q75": 70.0
+      },
+      "boxes_clipped_to_image": 0,
+      "image_sizes_top5": {
+        "1400x1050": 408,
+        "1400x788": 182,
+        "2000x1500": 125,
+        "1360x765": 106,
+        "1916x1078": 78
+      }
+    },
+    "val": {
+      "images": 548,
+      "images_without_valid_objects": 0,
+      "valid_objects_total": 38759,
+      "valid_objects_by_class": {
+        "pedestrian": 8844,
+        "people": 5125,
+        "bicycle": 1287,
+        "car": 14064,
+        "van": 1975,
+        "truck": 750,
+        "tricycle": 1045,
+        "awning-tricycle": 532,
+        "bus": 251,
+        "motor": 4886
+      },
+      "annotation_rows_by_kind": {
+        "ignored_region": 1378,
+        "others": 32,
+        "valid": 38759
+      },
+      "boxes_dropped_degenerate": 0,
+      "truncation_counts_valid": {
+        "0": 37287,
+        "1": 1472
+      },
+      "occlusion_counts_valid": {
+        "0": 16810,
+        "1": 18863,
+        "2": 3086
+      },
+      "small_objects_valid": 26575,
+      "small_object_fraction_valid": 0.6856,
+      "shared_class_objects": {
+        "person": 13969,
+        "bicycle": 1287,
+        "car": 14064,
+        "truck": 750,
+        "bus": 251,
+        "motorcycle": 4886
+      },
+      "shared_class_small_objects": {
+        "person": 12377,
+        "bicycle": 1053,
+        "car": 6902,
+        "truck": 289,
+        "bus": 116,
+        "motorcycle": 3977
+      },
+      "objects_per_image": {
+        "mean": 70.73,
+        "median": 65.0,
+        "max": 317,
+        "q25": 39.75,
+        "q75": 93.0
+      },
+      "boxes_clipped_to_image": 0,
+      "image_sizes_top5": {
+        "1360x765": 408,
+        "960x540": 121,
+        "1920x1080": 19
+      }
+    },
+    "test": {
+      "images": 1610,
+      "images_without_valid_objects": 0,
+      "valid_objects_total": 75102,
+      "valid_objects_by_class": {
+        "pedestrian": 21006,
+        "people": 6376,
+        "bicycle": 1302,
+        "car": 28074,
+        "van": 5771,
+        "truck": 2659,
+        "tricycle": 530,
+        "awning-tricycle": 599,
+        "bus": 2940,
+        "motor": 5845
+      },
+      "annotation_rows_by_kind": {
+        "ignored_region": 2180,
+        "others": 265,
+        "valid": 75102
+      },
+      "boxes_dropped_degenerate": 0,
+      "truncation_counts_valid": {
+        "0": 71833,
+        "1": 3269
+      },
+      "occlusion_counts_valid": {
+        "0": 42219,
+        "1": 25894,
+        "2": 6989
+      },
+      "small_objects_valid": 50816,
+      "small_object_fraction_valid": 0.6766,
+      "shared_class_objects": {
+        "person": 27382,
+        "bicycle": 1302,
+        "car": 28074,
+        "truck": 2659,
+        "bus": 2940,
+        "motorcycle": 5845
+      },
+      "shared_class_small_objects": {
+        "person": 24872,
+        "bicycle": 1066,
+        "car": 15112,
+        "truck": 777,
+        "bus": 702,
+        "motorcycle": 4844
+      },
+      "objects_per_image": {
+        "mean": 46.65,
+        "median": 36.0,
+        "max": 461,
+        "q25": 20.0,
+        "q75": 57.0
+      },
+      "boxes_clipped_to_image": 0,
+      "image_sizes_top5": {
+        "1400x788": 933,
+        "1400x1050": 274,
+        "1360x765": 167,
+        "1916x1078": 151,
+        "960x540": 49
+      }
+    }
+  },
+  "full_official_annotation_counts": {
+    "train": {
+      "images": 6471,
+      "images_without_valid_objects": 0,
+      "valid_objects_total": 343204,
+      "valid_objects_by_class": {
+        "pedestrian": 79337,
+        "people": 27059,
+        "bicycle": 10480,
+        "car": 144866,
+        "van": 24956,
+        "truck": 12875,
+        "tricycle": 4812,
+        "awning-tricycle": 3246,
+        "bus": 5926,
+        "motor": 29647
+      },
+      "annotation_rows_by_kind": {
+        "ignored_region": 8811,
+        "others": 1532,
+        "valid": 343204
+      },
+      "boxes_dropped_degenerate": 3,
+      "truncation_counts_valid": {
+        "0": 329831,
+        "1": 13373
+      },
+      "occlusion_counts_valid": {
+        "0": 167303,
+        "1": 142249,
+        "2": 33652
+      },
+      "small_objects_valid": 207524,
+      "small_object_fraction_valid": 0.6047,
+      "shared_class_objects": {
+        "person": 106396,
+        "bicycle": 10480,
+        "car": 144866,
+        "truck": 12875,
+        "bus": 5926,
+        "motorcycle": 29647
+      },
+      "shared_class_small_objects": {
+        "person": 88738,
+        "bicycle": 7100,
+        "car": 69801,
+        "truck": 3984,
+        "bus": 1657,
+        "motorcycle": 21964
+      },
+      "objects_per_image": {
+        "mean": 53.04,
+        "median": 42.0,
+        "max": 902,
+        "q25": 24.0,
+        "q75": 70.0
+      }
+    },
+    "val": {
+      "images": 548,
+      "images_without_valid_objects": 0,
+      "valid_objects_total": 38759,
+      "valid_objects_by_class": {
+        "pedestrian": 8844,
+        "people": 5125,
+        "bicycle": 1287,
+        "car": 14064,
+        "van": 1975,
+        "truck": 750,
+        "tricycle": 1045,
+        "awning-tricycle": 532,
+        "bus": 251,
+        "motor": 4886
+      },
+      "annotation_rows_by_kind": {
+        "ignored_region": 1378,
+        "others": 32,
+        "valid": 38759
+      },
+      "boxes_dropped_degenerate": 0,
+      "truncation_counts_valid": {
+        "0": 37287,
+        "1": 1472
+      },
+      "occlusion_counts_valid": {
+        "0": 16810,
+        "1": 18863,
+        "2": 3086
+      },
+      "small_objects_valid": 26575,
+      "small_object_fraction_valid": 0.6856,
+      "shared_class_objects": {
+        "person": 13969,
+        "bicycle": 1287,
+        "car": 14064,
+        "truck": 750,
+        "bus": 251,
+        "motorcycle": 4886
+      },
+      "shared_class_small_objects": {
+        "person": 12377,
+        "bicycle": 1053,
+        "car": 6902,
+        "truck": 289,
+        "bus": 116,
+        "motorcycle": 3977
+      },
+      "objects_per_image": {
+        "mean": 70.73,
+        "median": 65.0,
+        "max": 317,
+        "q25": 39.75,
+        "q75": 93.0
+      }
+    },
+    "test": {
+      "images": 1610,
+      "images_without_valid_objects": 0,
+      "valid_objects_total": 75102,
+      "valid_objects_by_class": {
+        "pedestrian": 21006,
+        "people": 6376,
+        "bicycle": 1302,
+        "car": 28074,
+        "van": 5771,
+        "truck": 2659,
+        "tricycle": 530,
+        "awning-tricycle": 599,
+        "bus": 2940,
+        "motor": 5845
+      },
+      "annotation_rows_by_kind": {
+        "ignored_region": 2180,
+        "others": 265,
+        "valid": 75102
+      },
+      "boxes_dropped_degenerate": 0,
+      "truncation_counts_valid": {
+        "0": 71833,
+        "1": 3269
+      },
+      "occlusion_counts_valid": {
+        "0": 42219,
+        "1": 25894,
+        "2": 6989
+      },
+      "small_objects_valid": 50816,
+      "small_object_fraction_valid": 0.6766,
+      "shared_class_objects": {
+        "person": 27382,
+        "bicycle": 1302,
+        "car": 28074,
+        "truck": 2659,
+        "bus": 2940,
+        "motorcycle": 5845
+      },
+      "shared_class_small_objects": {
+        "person": 24872,
+        "bicycle": 1066,
+        "car": 15112,
+        "truck": 777,
+        "bus": 702,
+        "motorcycle": 4844
+      },
+      "objects_per_image": {
+        "mean": 46.65,
+        "median": 36.0,
+        "max": 461,
+        "q25": 20.0,
+        "q75": 57.0
+      }
+    }
+  },
+  "yolo_conversion": "skipped (--verify-only)",
+  "class_names_yolo": [
+    "pedestrian",
+    "people",
+    "bicycle",
+    "car",
+    "van",
+    "truck",
+    "tricycle",
+    "awning-tricycle",
+    "bus",
+    "motor"
+  ],
+  "shared_eval_classes": [
+    "person",
+    "bicycle",
+    "car",
+    "truck",
+    "bus",
+    "motorcycle"
+  ],
+  "excluded_from_shared_eval": [
+    "van",
+    "tricycle",
+    "awning-tricycle",
+    "others",
+    "ignored-region",
+    "score-0 boxes"
+  ],
+  "small_object_definition": "valid GT box area < 1024 px^2 (32x32) in original image coordinates",
+  "crowded_scene_definition": {
+    "rule": "test images whose annotated object count (valid category 1-10 boxes) is >= the 0.75 quantile of the test set",
+    "threshold_objects": 57.0,
+    "num_crowded_images": 410,
+    "file": "outputs/manifests/test_crowded.txt"
+  },
+  "speed_benchmark_images": {
+    "count": 200,
+    "file": "outputs/manifests/speed_benchmark.txt"
+  },
+  "notes": [
+    "Full-split counts use the raw annotation boxes; selected-subset counts use boxes clipped to the image.",
+    "Training labels contain only 'valid' boxes; ignored regions (category 0), 'others' (11) and score-0 boxes are excluded."
+  ]
+}

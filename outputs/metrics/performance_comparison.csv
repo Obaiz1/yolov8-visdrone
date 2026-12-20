@@ -1,0 +1,20 @@
+metric,baseline_yolov8n_coco,fine_tuned_yolov8n_visdrone,difference_ft_minus_base
+"Precision (conf>=0.25, IoU>=0.5)",0.7274,0.7168,-0.0106
+"Recall (conf>=0.25, IoU>=0.5)",0.0694,0.2588,+0.1894
+mAP@0.5,0.0610,0.2156,+0.1546
+mAP@0.5:0.95,0.0330,0.1210,+0.0880
+"Inference time (ms/image, model forward only)",83.02,78.95,-4.08
+FPS (1000 / inference ms),12.04,12.67,+0.62
+AP_small (area<32^2) mAP@0.5:0.95,0.0088,0.0383,+0.0295
+AP50_small,0.0224,0.0957,+0.0732
+Small-object recall (conf>=0.25),0.0133,0.1175,+0.1042
+F1 (conf>=0.25),0.1267,0.3803,+0.2536
+True positives,4734,17653,+12919
+False positives,1774,6974,+5200
+False negatives,63468,50549,-12919
+crowded scenes: mAP@0.5,0.0598,0.1901,+0.1303
+crowded scenes: Precision,0.7560,0.6878,-0.0682
+crowded scenes: Recall,0.0636,0.1936,+0.1300
+non crowded scenes: mAP@0.5,0.0609,0.2306,+0.1697
+non crowded scenes: Precision,0.7002,0.7388,+0.0386
+non crowded scenes: Recall,0.0766,0.3394,+0.2628

@@ -1,0 +1,37 @@
+{
+  "selected_before_running_any_model": true,
+  "rule": "equal picks from the sparse/medium/crowded thirds of the test set by annotated object count (seeded)",
+  "seed": 42,
+  "samples": [
+    {
+      "image": "9999938_00000_d_0000516.jpg",
+      "annotated_objects": 5,
+      "density_group": "sparse"
+    },
+    {
+      "image": "9999952_00000_d_0000067.jpg",
+      "annotated_objects": 10,
+      "density_group": "sparse"
+    },
+    {
+      "image": "9999952_00000_d_0000052.jpg",
+      "annotated_objects": 35,
+      "density_group": "medium"
+    },
+    {
+      "image": "9999938_00000_d_0000288.jpg",
+      "annotated_objects": 37,
+      "density_group": "medium"
+    },
+    {
+      "image": "9999979_00000_d_0000008.jpg",
+      "annotated_objects": 57,
+      "density_group": "crowded"
+    },
+    {
+      "image": "9999938_00000_d_0000373.jpg",
+      "annotated_objects": 65,
+      "density_group": "crowded"
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "model": "fine_tuned",
+  "description": "YOLOv8n initialised from the same yolov8n.pt and fine-tuned on the VisDrone train subset; best.pt selected on the validation split",
+  "evaluated_at": "2026-12-20T22:26:53+05:00",
+  "smoke_test": false,
+  "weights": {
+    "path": "outputs/training/weights/best.pt",
+    "sha256": "723e71069a062ea6f830b2253654260f48a82dc1b203c2e3f162387095b6b9e4",
+    "num_classes": 10
+  },
+  "class_mapping_used": {
+    "pedestrian": "person",
+    "people": "person",
+    "bicycle": "bicycle",
+    "car": "car",
+    "truck": "truck",
+    "bus": "bus",
+    "motor": "motorcycle"
+  },
+  "test_set": {
+    "manifest": "outputs/manifests/test.txt",
+    "manifest_sha256": "9e43d433c90cba453e7692e8b8bd946be8cff5c58ea2ac60bba6e1a8a48af13d",
+    "images": 1610,
+    "official_split": "VisDrone2019-DET-test-dev",
+    "evaluated_gt_objects": 68202,
+    "ignore_boxes": 9345,
+    "crowded_images": 410
+  },
+  "protocol": {
+    "imgsz": 640,
+    "batch": 1,
+    "device": "cpu",
+    "half": false,
+    "conf_for_ap": 0.001,
+    "nms_iou": 0.7,
+    "max_det": 500,
+    "shared_nms_iou": 0.7,
+    "operating_conf": 0.25,
+    "operating_iou": 0.5,
+    "ignore_ioa": 0.5,
+    "small_area_px": 1024,
+    "classes_filter_at_inference": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      8,
+      9
+    ],
+    "ap_evaluator": "pycocotools COCOeval (bbox), IoU 0.50:0.05:0.95, 101-pt interpolation, macro over classes with GT",
+    "precision_recall": "micro-averaged at conf>=operating_conf, IoU>=operating_iou, greedy by confidence",
+    "ignore_rule": "excluded classes, 'others', ignored regions and score-0 boxes are iscrowd ignore boxes for every shared class (detections inside them are not counted)"
+  },
+  "shared_nms_removed_boxes": 2327,
+  "detections_conf_ge_ap_threshold": 739074,
+  "metrics": {
+    "precision": 0.7168148779794534,
+    "recall": 0.2588340517873376,
+    "f1": 0.38033373191567293,
+    "mAP50": 0.21555858631949415,
+    "mAP50_95": 0.12100167952319706,
+    "mAP75": 0.12221615190885925,
+    "AP_small": 0.03827419034288041,
+    "AP50_small": 0.09565527142726431,
+    "AP_medium": 0.19108473235568504,
+    "AP_large": 0.357764815126282,
+    "small_object_recall": 0.1174930867793891,
+    "TP": 17653,
+    "FP": 6974,
+    "FN": 50549
+  },
+  "coco_eval_all": {
+    "mAP50_95": 0.12100167952319706,
+    "mAP50": 0.21555858631949415,
+    "mAP75": 0.12221615190885925,
+    "AP_small": 0.03827419034288041,
+    "AP50_small": 0.09565527142726431,
+    "AP_medium": 0.19108473235568504,
+    "AP_large": 0.357764815126282,
+    "AR_maxdet": 0.20137523978688432,
+    "AR50_maxdet": 0.3627611010443485,
+    "AR_small_maxdet": 0.07867478803245367,
+    "per_class": {
+      "person": {
+        "AP50_95": 0.04503245740089628,
+        "AP50": 0.12214949978409818,
+        "AP_small": 0.025092823188186793
+      },
+      "bicycle": {
+        "AP50_95": 0.0069454461976475165,
+        "AP50": 0.012380748465735161,
+        "AP_small": 0.00020796367600341582
+      },
+      "car": {
+        "AP50_95": 0.32421526344860163,
+        "AP50": 0.5692512022746306,
+        "AP_small": 0.15371931611056924
+      },
+      "truck": {
+        "AP50_95": 0.07427493733553737,
+        "AP50": 0.13075821621625866,
+        "AP_small": 0.010207535517925533
+      },
+      "bus": {
+        "AP50_95": 0.2361587110383413,
+        "AP50": 0.354544043845618,
+        "AP_small": 0.01524590713218809
+      },
+      "motorcycle": {
+        "AP50_95": 0.0393832617181582,
+        "AP50": 0.10426780733062453,
+        "AP_small": 0.025171596432409408
+      }
+    },
+    "images_evaluated": 1610,
+    "detections_evaluated": 739074,
+    "max_dets": 500
+  },
+  "operating_point_all": {
+    "conf_threshold": 0.25,
+    "iou_threshold": 0.5,
+    "ignore_ioa_threshold": 0.5,
+    "images": 1610,
+    "TP": 17653,
+    "FP": 6974,
+    "FN": 50549,
+    "GT": 68202,
+    "precision": 0.7168148779794534,
+    "recall": 0.2588340517873376,
+    "f1": 0.38033373191567293,
+    "macro_precision": 0.6731359503572795,
+    "macro_recall": 0.1746134435289153,
+    "small_objects_GT": 47373,
+    "small_objects_detected": 5566,
+    "small_object_recall": 0.1174930867793891,
+    "per_class": {
+      "person": {
+        "TP": 2150,
+        "FP": 1285,
+        "FN": 25232,
+        "GT": 27382,
+        "precision": 0.6259097525473072,
+        "recall": 0.07851873493535899,
+        "f1": 0.13953337443618782
+      },
+      "bicycle": {
+        "TP": 1,
+        "FP": 0,
+        "FN": 1301,
+        "GT": 1302,
+        "precision": 1.0,
+        "recall": 0.0007680491551459293,
+        "f1": 0.0015349194167306218
+      },
+      "car": {
+        "TP": 13916,
+        "FP": 4523,
+        "FN": 14158,
+        "GT": 28074,
+        "precision": 0.7547047019903466,
+        "recall": 0.49568996224264444,
+        "f1": 0.5983703480747318
+      },
+      "truck": {
+        "TP": 264,
+        "FP": 295,
+        "FN": 2395,
+        "GT": 2659,
+        "precision": 0.47227191413237923,
+        "recall": 0.09928544565626175,
+        "f1": 0.16407706650093226
+      },
+      "bus": {
+        "TP": 871,
+        "FP": 296,
+        "FN": 2069,
+        "GT": 2940,
+        "precision": 0.7463581833761782,
+        "recall": 0.29625850340136056,
+        "f1": 0.42415388361334305
+      },
+      "motorcycle": {
+        "TP": 451,
+        "FP": 575,
+        "FN": 5394,
+        "GT": 5845,
+        "precision": 0.4395711500974659,
+        "recall": 0.07715996578272027,
+        "f1": 0.13127637898413622
+      }
+    }
+  },
+  "crowded_scenes": {
+    "coco_eval": {
+      "mAP50_95": 0.10173588399285652,
+      "mAP50": 0.1901239196641175,
+      "mAP75": 0.09885590107968496,
+      "AP_small": 0.03340357742090611,
+      "AP50_small": 0.08941379260226334,
+      "AP_medium": 0.18804230359169632,
+      "AP_large": 0.3562090945978962,
+      "AR_maxdet": 0.16523664932620633,
+      "AR50_maxdet": 0.3101151214874742,
+      "AR_small_maxdet": 0.06940456899785277,
+      "per_class": {
+        "person": {
+          "AP50_95": 0.04450284983300046,
+          "AP50": 0.1231950513396751,
+          "AP_small": 0.023978713066305085
+        },
+        "bicycle": {
+          "AP50_95": 0.006340711798944065,
+          "AP50": 0.011213055882639118,
+          "AP_small": 8.640978347279347e-05
+        },
+        "car": {
+          "AP50_95": 0.27332430557752013,
+          "AP50": 0.5009037040045615,
+          "AP_small": 0.12806109199186796
+        },
+        "truck": {
+          "AP50_95": 0.05917608151698398,
+          "AP50": 0.10544906436225938,
+          "AP_small": 0.003102746067034596
+        },
+        "bus": {
+          "AP50_95": 0.18808980132369316,
+          "AP50": 0.2814625004898182,
+          "AP_small": 0.013667135883260467
+        },
+        "motorcycle": {
+          "AP50_95": 0.03898155390699726,
+          "AP50": 0.11852014190575179,
+          "AP_small": 0.03152536773349575
+        }
+      },
+      "images_evaluated": 410,
+      "detections_evaluated": 202908,
+      "max_dets": 500
+    },
+    "operating_point": {
+      "conf_threshold": 0.25,
+      "iou_threshold": 0.5,
+      "ignore_ioa_threshold": 0.5,
+      "images": 410,
+      "TP": 7300,
+      "FP": 3314,
+      "FN": 30399,
+      "GT": 37699,
+      "precision": 0.6877708686640286,
+      "recall": 0.1936390885699886,
+      "f1": 0.3021960962887836,
+      "macro_precision": 0.6814626461897578,
+      "macro_recall": 0.14795767081233044,
+      "small_objects_GT": 29269,
+      "small_objects_detected": 2705,
+      "small_object_recall": 0.09241859988383615,
+      "per_class": {
+        "person": {
+          "TP": 1557,
+          "FP": 967,
+          "FN": 17440,
+          "GT": 18997,
+          "precision": 0.616877971473851,
+          "recall": 0.08196030952255619,
+          "f1": 0.1446958784443102
+        },
+        "bicycle": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 771,
+          "GT": 772,
+          "precision": 1.0,
+          "recall": 0.0012953367875647669,
+          "f1": 0.00258732212160414
+        },
+        "car": {
+          "TP": 5135,
+          "FP": 1906,
+          "FN": 6933,
+          "GT": 12068,
+          "precision": 0.7292998153671354,
+          "recall": 0.4255054690089493,
+          "f1": 0.5374430896436234
+        },
+        "truck": {
+          "TP": 74,
+          "FP": 90,
+          "FN": 977,
+          "GT": 1051,
+          "precision": 0.45121951219512196,
+          "recall": 0.07040913415794481,
+          "f1": 0.12181069958847734
+        },
+        "bus": {
+          "TP": 239,
+          "FP": 66,
+          "FN": 797,
+          "GT": 1036,
+          "precision": 0.7836065573770492,
+          "recall": 0.2306949806949807,
+          "f1": 0.3564504101416853
+        },
+        "motorcycle": {
+          "TP": 294,
+          "FP": 285,
+          "FN": 3481,
+          "GT": 3775,
+          "precision": 0.5077720207253886,
+          "recall": 0.07788079470198675,
+          "f1": 0.13504823151125403
+        }
+      }
+    }
+  },
+  "non_crowded_scenes": {
+    "coco_eval": {
+      "mAP50_95": 0.13283218365578137,
+      "mAP50": 0.23061446643066702,
+      "mAP75": 0.13741929361680505,
+      "AP_small": 0.04162571076743414,
+      "AP50_small": 0.0996621504201572,
+      "AP_medium": 0.19242338426081373,
+      "AP_large": 0.3166364791405107,
+      "AR_maxdet": 0.22865278245605142,
+      "AR50_maxdet": 0.4055627117097806,
+      "AR_small_maxdet": 0.088110001525905,
+      "per_class": {
+        "person": {
+          "AP50_95": 0.04568072650684064,
+          "AP50": 0.12055661882183903,
+          "AP_small": 0.027993869418209295
+        },
+        "bicycle": {
+          "AP50_95": 0.007914252689277425,
+          "AP50": 0.014517272988767796,
+          "AP_small": 0.0005908240649083587
+        },
+        "car": {
+          "AP50_95": 0.3614017069085407,
+          "AP50": 0.6201356548657909,
+          "AP_small": 0.1780999626190565
+        },
+        "truck": {
+          "AP50_95": 0.08484882224369378,
+          "AP50": 0.1484253453826953,
+          "AP_small": 0.010824991872388083
+        },
+        "bus": {
+          "AP50_95": 0.26329279220679236,
+          "AP50": 0.39650799568322964,
+          "AP_small": 0.019100242310056303
+        },
+        "motorcycle": {
+          "AP50_95": 0.03385480137954348,
+          "AP50": 0.08354391084167925,
+          "AP_small": 0.013144374319986253
+        }
+      },
+      "images_evaluated": 1200,
+      "detections_evaluated": 536166,
+      "max_dets": 500
+    },
+    "operating_point": {
+      "conf_threshold": 0.25,
+      "iou_threshold": 0.5,
+      "ignore_ioa_threshold": 0.5,
+      "images": 1200,
+      "TP": 10353,
+      "FP": 3660,
+      "FN": 20150,
+      "GT": 30503,
+      "precision": 0.7388139584671377,
+      "recall": 0.3394092384355637,
+      "f1": 0.4651361308293647,
+      "macro_precision": 0.597350618736955,
+      "macro_recall": 0.19087761445219498,
+      "small_objects_GT": 18104,
+      "small_objects_detected": 2861,
+      "small_object_recall": 0.15803137428192665,
+      "per_class": {
+        "person": {
+          "TP": 593,
+          "FP": 318,
+          "FN": 7792,
+          "GT": 8385,
+          "precision": 0.6509330406147091,
+          "recall": 0.07072152653548003,
+          "f1": 0.12758175559380378
+        },
+        "bicycle": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 530,
+          "GT": 530,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "car": {
+          "TP": 8781,
+          "FP": 2617,
+          "FN": 7225,
+          "GT": 16006,
+          "precision": 0.7703983154939463,
+          "recall": 0.5486067724603274,
+          "f1": 0.6408553495840024
+        },
+        "truck": {
+          "TP": 190,
+          "FP": 205,
+          "FN": 1418,
+          "GT": 1608,
+          "precision": 0.4810126582278481,
+          "recall": 0.1181592039800995,
+          "f1": 0.18971542685971043
+        },
+        "bus": {
+          "TP": 632,
+          "FP": 230,
+          "FN": 1272,
+          "GT": 1904,
+          "precision": 0.7331786542923434,
+          "recall": 0.3319327731092437,
+          "f1": 0.45697758496023133
+        },
+        "motorcycle": {
+          "TP": 157,
+          "FP": 290,
+          "FN": 1913,
+          "GT": 2070,
+          "precision": 0.3512304250559284,
+          "recall": 0.07584541062801932,
+          "f1": 0.12475168851807708
+        }
+      }
+    }
+  },
+  "cross_check_vs_cocoeval_matches": {
+    "agree": true,
+    "cocoeval_counts": {
+      "TP": 17653,
+      "FP": 6974,
+      "GT": 68202
+    }
+  },
+  "speed_during_evaluation_ms": {
+    "preprocess": {
+      "mean_ms": 2.635321614877245,
+      "median_ms": 2.5161499997921055
+    },
+    "inference": {
+      "mean_ms": 67.97236614907345,
+      "median_ms": 65.37110000044777
+    },
+    "postprocess": {
+      "mean_ms": 5.841458819897683,
+      "median_ms": 3.600699999878998
+    }
+  },
+  "speed_note": "Timings recorded during the accuracy run (conf=0.001, so post-processing is heavier). Use outputs/metrics/speed_benchmark.json for the reported inference time / FPS.",
+  "environment": {
+    "captured_at": "2026-12-20T22:26:53+05:00",
+    "python": "3.12.15",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "12th Gen Intel(R) Core(TM) i5-1235U",
+    "cpu_count_logical": 12,
+    "in_colab": false,
+    "packages": {
+      "torch": "2.16.0+cpu",
+      "torchvision": "0.29.2+cpu",
+      "ultralytics": "8.4.250",
+      "cv2": "5.1.0",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "matplotlib": "3.11.2",
+      "pycocotools": "installed",
+      "yaml": "6.0.5",
+      "PIL": "13.0.0"
+    },
+    "torch_threads": 8,
+    "cuda_available": false,
+    "cuda_version": null,
+    "gpu": null
+  }
+}

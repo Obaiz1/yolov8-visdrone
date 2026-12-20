@@ -1,0 +1,144 @@
+{
+  "display_threshold": 0.25,
+  "protocol": "shared classes, same matching rule as the metrics",
+  "samples": [
+    {
+      "image": "9999938_00000_d_0000516.jpg",
+      "density_group": "sparse",
+      "gt_objects": 5,
+      "baseline": {
+        "detections": 0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 5,
+        "ignored": 0,
+        "mean_confidence_all": null,
+        "mean_confidence_TP": null
+      },
+      "fine_tuned": {
+        "detections": 5,
+        "TP": 4,
+        "FP": 1,
+        "FN": 1,
+        "ignored": 0,
+        "mean_confidence_all": 0.6213439999999999,
+        "mean_confidence_TP": 0.6611075
+      }
+    },
+    {
+      "image": "9999952_00000_d_0000067.jpg",
+      "density_group": "sparse",
+      "gt_objects": 9,
+      "baseline": {
+        "detections": 0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 9,
+        "ignored": 0,
+        "mean_confidence_all": null,
+        "mean_confidence_TP": null
+      },
+      "fine_tuned": {
+        "detections": 5,
+        "TP": 4,
+        "FP": 0,
+        "FN": 5,
+        "ignored": 1,
+        "mean_confidence_all": 0.636862,
+        "mean_confidence_TP": 0.7126775
+      }
+    },
+    {
+      "image": "9999952_00000_d_0000052.jpg",
+      "density_group": "medium",
+      "gt_objects": 31,
+      "baseline": {
+        "detections": 2,
+        "TP": 1,
+        "FP": 1,
+        "FN": 30,
+        "ignored": 0,
+        "mean_confidence_all": 0.26528,
+        "mean_confidence_TP": 0.26851
+      },
+      "fine_tuned": {
+        "detections": 26,
+        "TP": 19,
+        "FP": 3,
+        "FN": 12,
+        "ignored": 4,
+        "mean_confidence_all": 0.45628153846153846,
+        "mean_confidence_TP": 0.4750842105263158
+      }
+    },
+    {
+      "image": "9999938_00000_d_0000288.jpg",
+      "density_group": "medium",
+      "gt_objects": 25,
+      "baseline": {
+        "detections": 1,
+        "TP": 0,
+        "FP": 1,
+        "FN": 25,
+        "ignored": 0,
+        "mean_confidence_all": 0.33344,
+        "mean_confidence_TP": null
+      },
+      "fine_tuned": {
+        "detections": 25,
+        "TP": 16,
+        "FP": 4,
+        "FN": 9,
+        "ignored": 5,
+        "mean_confidence_all": 0.41753,
+        "mean_confidence_TP": 0.45124375000000005
+      }
+    },
+    {
+      "image": "9999979_00000_d_0000008.jpg",
+      "density_group": "crowded",
+      "gt_objects": 51,
+      "baseline": {
+        "detections": 10,
+        "TP": 8,
+        "FP": 2,
+        "FN": 43,
+        "ignored": 0,
+        "mean_confidence_all": 0.37923399999999996,
+        "mean_confidence_TP": 0.40308499999999997
+      },
+      "fine_tuned": {
+        "detections": 46,
+        "TP": 27,
+        "FP": 6,
+        "FN": 24,
+        "ignored": 13,
+        "mean_confidence_all": 0.45986260869565215,
+        "mean_confidence_TP": 0.5314851851851853
+      }
+    },
+    {
+      "image": "9999938_00000_d_0000373.jpg",
+      "density_group": "crowded",
+      "gt_objects": 64,
+      "baseline": {
+        "detections": 0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 64,
+        "ignored": 0,
+        "mean_confidence_all": null,
+        "mean_confidence_TP": null
+      },
+      "fine_tuned": {
+        "detections": 5,
+        "TP": 3,
+        "FP": 2,
+        "FN": 61,
+        "ignored": 0,
+        "mean_confidence_all": 0.376842,
+        "mean_confidence_TP": 0.42250666666666664
+      }
+    }
+  ]
+}

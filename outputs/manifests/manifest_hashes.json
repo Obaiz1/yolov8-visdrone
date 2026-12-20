@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "manifests": {
+    "train": {
+      "file": "outputs/manifests/train.txt",
+      "images": 1000,
+      "sha256": "18ec2e4204fffe00e769688336e3f30b09e382ef01dbf853bdd0524f2d523c57",
+      "official_split": "VisDrone2019-DET-train"
+    },
+    "val": {
+      "file": "outputs/manifests/val.txt",
+      "images": 548,
+      "sha256": "d546ef6e1e3e86d53f7d43f7edc719a061c36329cf92853ee120f9f37519f302",
+      "official_split": "VisDrone2019-DET-val"
+    },
+    "test": {
+      "file": "outputs/manifests/test.txt",
+      "images": 1610,
+      "sha256": "9e43d433c90cba453e7692e8b8bd946be8cff5c58ea2ac60bba6e1a8a48af13d",
+      "official_split": "VisDrone2019-DET-test-dev"
+    }
+  }
+}

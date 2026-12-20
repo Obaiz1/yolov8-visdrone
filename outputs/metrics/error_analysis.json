@@ -1,0 +1,360 @@
+{
+  "created_at": "2026-12-20T22:42:25+05:00",
+  "protocol": {
+    "confidence": 0.25,
+    "match_iou": 0.5,
+    "ignore_ioa": 0.5,
+    "localisation_min_iou": 0.1,
+    "size_groups_px": "small < 32x32, medium < 96x96, large >= 96x96",
+    "fp_group_order": [
+      "duplicate",
+      "wrong_class",
+      "poor_localisation",
+      "wrong_class_poor_box",
+      "background"
+    ]
+  },
+  "models": {
+    "baseline": {
+      "TP": 4734,
+      "FP": 1774,
+      "FN": 63468,
+      "GT": 68202,
+      "reproduces_evaluation_counts": true,
+      "fp_groups": {
+        "duplicate": 160,
+        "wrong_class": 465,
+        "poor_localisation": 479,
+        "wrong_class_poor_box": 129,
+        "background": 541
+      },
+      "fp_group_fraction": {
+        "duplicate": 0.09019165727170236,
+        "wrong_class": 0.262119503945885,
+        "poor_localisation": 0.27001127395715896,
+        "wrong_class_poor_box": 0.07271702367531004,
+        "background": 0.30496054114994364
+      },
+      "fp_by_predicted_class": {
+        "person": 328,
+        "bicycle": 3,
+        "car": 1097,
+        "truck": 163,
+        "bus": 164,
+        "motorcycle": 19
+      },
+      "fp_groups_by_predicted_class": {
+        "duplicate": {
+          "person": 53,
+          "bicycle": 0,
+          "car": 106,
+          "truck": 0,
+          "bus": 0,
+          "motorcycle": 1
+        },
+        "wrong_class": {
+          "person": 36,
+          "bicycle": 0,
+          "car": 263,
+          "truck": 85,
+          "bus": 77,
+          "motorcycle": 4
+        },
+        "poor_localisation": {
+          "person": 136,
+          "bicycle": 0,
+          "car": 321,
+          "truck": 15,
+          "bus": 0,
+          "motorcycle": 7
+        },
+        "wrong_class_poor_box": {
+          "person": 13,
+          "bicycle": 2,
+          "car": 97,
+          "truck": 7,
+          "bus": 6,
+          "motorcycle": 4
+        },
+        "background": {
+          "person": 90,
+          "bicycle": 1,
+          "car": 310,
+          "truck": 56,
+          "bus": 81,
+          "motorcycle": 3
+        }
+      },
+      "wrong_class_pairs_predicted_vs_true": [
+        {
+          "predicted": "car",
+          "true": "truck",
+          "count": 139
+        },
+        {
+          "predicted": "car",
+          "true": "bus",
+          "count": 58
+        },
+        {
+          "predicted": "car",
+          "true": "motorcycle",
+          "count": 54
+        },
+        {
+          "predicted": "truck",
+          "true": "car",
+          "count": 51
+        },
+        {
+          "predicted": "bus",
+          "true": "car",
+          "count": 48
+        },
+        {
+          "predicted": "truck",
+          "true": "bus",
+          "count": 34
+        },
+        {
+          "predicted": "bus",
+          "true": "truck",
+          "count": 29
+        },
+        {
+          "predicted": "person",
+          "true": "motorcycle",
+          "count": 25
+        },
+        {
+          "predicted": "person",
+          "true": "bicycle",
+          "count": 8
+        },
+        {
+          "predicted": "car",
+          "true": "person",
+          "count": 8
+        },
+        {
+          "predicted": "car",
+          "true": "bicycle",
+          "count": 4
+        },
+        {
+          "predicted": "person",
+          "true": "car",
+          "count": 3
+        },
+        {
+          "predicted": "motorcycle",
+          "true": "person",
+          "count": 2
+        },
+        {
+          "predicted": "motorcycle",
+          "true": "bicycle",
+          "count": 2
+        }
+      ],
+      "gt_by_size": {
+        "small": 47373,
+        "medium": 18652,
+        "large": 2177
+      },
+      "found_by_size": {
+        "small": 629,
+        "medium": 3355,
+        "large": 750
+      },
+      "missed_by_size": {
+        "small": 46744,
+        "medium": 15297,
+        "large": 1427
+      },
+      "recall_by_size": {
+        "small": 0.013277605387034808,
+        "medium": 0.17987347201372508,
+        "large": 0.34451079467156637
+      },
+      "missed_fraction_by_size": {
+        "small": 0.7364971324131846,
+        "medium": 0.241019096237474,
+        "large": 0.0224837713493414
+      }
+    },
+    "fine_tuned": {
+      "TP": 17653,
+      "FP": 6974,
+      "FN": 50549,
+      "GT": 68202,
+      "reproduces_evaluation_counts": true,
+      "fp_groups": {
+        "duplicate": 1346,
+        "wrong_class": 1158,
+        "poor_localisation": 2177,
+        "wrong_class_poor_box": 447,
+        "background": 1846
+      },
+      "fp_group_fraction": {
+        "duplicate": 0.19300258101519932,
+        "wrong_class": 0.16604531115572124,
+        "poor_localisation": 0.31215944938342416,
+        "wrong_class_poor_box": 0.06409521078290795,
+        "background": 0.26469744766274733
+      },
+      "fp_by_predicted_class": {
+        "person": 1285,
+        "bicycle": 0,
+        "car": 4523,
+        "truck": 295,
+        "bus": 296,
+        "motorcycle": 575
+      },
+      "fp_groups_by_predicted_class": {
+        "duplicate": {
+          "person": 308,
+          "bicycle": 0,
+          "car": 976,
+          "truck": 6,
+          "bus": 13,
+          "motorcycle": 43
+        },
+        "wrong_class": {
+          "person": 75,
+          "bicycle": 0,
+          "car": 581,
+          "truck": 155,
+          "bus": 166,
+          "motorcycle": 181
+        },
+        "poor_localisation": {
+          "person": 693,
+          "bicycle": 0,
+          "car": 1303,
+          "truck": 31,
+          "bus": 16,
+          "motorcycle": 134
+        },
+        "wrong_class_poor_box": {
+          "person": 21,
+          "bicycle": 0,
+          "car": 320,
+          "truck": 15,
+          "bus": 13,
+          "motorcycle": 78
+        },
+        "background": {
+          "person": 188,
+          "bicycle": 0,
+          "car": 1343,
+          "truck": 88,
+          "bus": 88,
+          "motorcycle": 139
+        }
+      },
+      "wrong_class_pairs_predicted_vs_true": [
+        {
+          "predicted": "car",
+          "true": "truck",
+          "count": 339
+        },
+        {
+          "predicted": "car",
+          "true": "bus",
+          "count": 189
+        },
+        {
+          "predicted": "truck",
+          "true": "bus",
+          "count": 139
+        },
+        {
+          "predicted": "bus",
+          "true": "truck",
+          "count": 132
+        },
+        {
+          "predicted": "motorcycle",
+          "true": "person",
+          "count": 91
+        },
+        {
+          "predicted": "motorcycle",
+          "true": "bicycle",
+          "count": 86
+        },
+        {
+          "predicted": "person",
+          "true": "motorcycle",
+          "count": 55
+        },
+        {
+          "predicted": "car",
+          "true": "motorcycle",
+          "count": 36
+        },
+        {
+          "predicted": "bus",
+          "true": "car",
+          "count": 34
+        },
+        {
+          "predicted": "truck",
+          "true": "car",
+          "count": 16
+        },
+        {
+          "predicted": "person",
+          "true": "bicycle",
+          "count": 15
+        },
+        {
+          "predicted": "car",
+          "true": "person",
+          "count": 15
+        },
+        {
+          "predicted": "person",
+          "true": "car",
+          "count": 5
+        },
+        {
+          "predicted": "motorcycle",
+          "true": "car",
+          "count": 4
+        },
+        {
+          "predicted": "car",
+          "true": "bicycle",
+          "count": 2
+        }
+      ],
+      "gt_by_size": {
+        "small": 47373,
+        "medium": 18652,
+        "large": 2177
+      },
+      "found_by_size": {
+        "small": 5566,
+        "medium": 10618,
+        "large": 1469
+      },
+      "missed_by_size": {
+        "small": 41807,
+        "medium": 8034,
+        "large": 708
+      },
+      "recall_by_size": {
+        "small": 0.1174930867793891,
+        "medium": 0.5692687111301737,
+        "large": 0.6747818098300413
+      },
+      "missed_fraction_by_size": {
+        "small": 0.8270588933510059,
+        "medium": 0.1589348948544976,
+        "large": 0.01400621179449643
+      }
+    }
+  }
+}

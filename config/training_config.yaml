@@ -1,0 +1,62 @@
+# Experiment configuration — AI 375 Computer Vision, Assignment 02 (Obaiz Mehmood, F2023376067)
+# Small object detection with YOLOv8n: COCO-pretrained baseline vs VisDrone fine-tuned model.
+# Every script reads this file. Command-line flags override individual values and the
+# value actually used is written to outputs/ so the run can be reproduced exactly.
+
+seed: 42
+
+data:
+  # Root folder for downloads, extraction and the converted YOLO dataset (kept OUT of Git).
+  # Relative paths are resolved from the project root. Override with --data-root or the
+  # environment variable VISDRONE_DATA_ROOT (useful in Colab / on another drive).
+  data_root: datasets/VisDrone
+  # Official VisDrone2019-DET archives as documented by Ultralytics (docs.ultralytics.com/datasets/detect/visdrone/).
+  download_urls:
+    train: https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-train.zip
+    val: https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-val.zip
+    test-dev: https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-test-dev.zip
+  expected_zip_bytes:
+    train: 1549875511
+    val: 81638851
+    test-dev: 311251787
+  # Deterministic subsets, chosen with `seed` BEFORE any experiment. null = use the whole official split.
+  subset:
+    train: 1000     # images from the official train split used for fine-tuning (CPU budget, see STATUS.md)
+    val: null       # all 548 official validation images (model selection only)
+    test: null      # all 1,610 official test-dev images (final held-out evaluation only)
+  min_box_side_px: 1  # after clipping to the image, boxes thinner than this are dropped (logged)
+
+model:
+  pretrained: yolov8n.pt   # official COCO-pretrained checkpoint (downloaded by Ultralytics from github.com/ultralytics/assets)
+
+train:
+  imgsz: 640
+  epochs: 10
+  batch: 8
+  optimizer: AdamW
+  lr0: 0.001
+  workers: 2
+  patience: 5
+  device: cpu        # set to 0 on a CUDA GPU (e.g. Google Colab)
+  deterministic: true
+  # Everything else uses the Ultralytics defaults of the installed version; the full resolved
+  # argument list is saved to outputs/training/args.yaml after training.
+
+evaluation:
+  imgsz: 640            # identical for both models
+  batch: 1              # one image at a time, identical for both models
+  device: cpu
+  half: false           # FP32 for both models
+  conf_for_ap: 0.001    # low threshold so AP sees the full precision-recall ranking
+  nms_iou: 0.7          # NMS IoU inside YOLO (Ultralytics validation default), identical for both
+  max_det: 500          # per image; matches the official VisDrone-DET protocol (maxDets=500)
+  shared_nms_iou: 0.7   # class-aware NMS after mapping to the shared taxonomy (merges pedestrian/people duplicates)
+  operating_conf: 0.25  # predeclared operating point for Precision/Recall/FP/FN
+  operating_iou: 0.5
+  ignore_ioa: 0.5       # a detection is ignored if >= this fraction of its area lies inside an ignore box (COCO crowd rule at IoU 0.5)
+  small_area_px: 1024   # "small object" = GT area < 32*32 pixels in ORIGINAL image coordinates (COCO definition)
+  crowded_quantile: 0.75  # crowded scene = test image in the top quartile of annotated object count
+  num_visual_samples: 6
+  speed_images: 200     # fixed, seeded subset of test images for latency measurement
+  speed_warmup: 10
+  speed_rounds: 2

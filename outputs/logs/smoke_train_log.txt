@@ -1,0 +1,79 @@
+[2026-12-20T20:39:00+05:00] pretrained checkpoint models/yolov8n.pt sha256=f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36
+Ultralytics 8.4.250  Python-3.12.15 torch-2.16.0+cpu CPU (12th Gen Intel Core i5-1235U)
+[34m[1mengine\trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=8, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=<DATA_ROOT>\yolo\smoke_data.yaml, degrees=0.0, deterministic=True, device=cpu, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=1, erasing=0.4, exist_ok=True, fliplr=0.5, flipud=0.0, format=torchscript, fraction=16, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=640, iou=None, kobj=1.0, line_width=None, lr0=0.001, lrf=0.01, mask_ratio=4, max_det=None, mixup=0.0, mode=train, model=.\models\yolov8n.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=yolov8n_visdrone_smoke, nbs=64, nms=None, opset=None, optimize=False, optimizer=AdamW, overlap_mask=True, patience=5, perspective=0.0, plots=False, pose=12.0, pretrained=True, profile=False, project=.\runs\train, quantize=None, rect=False, resume=False, retina_masks=True, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=.\runs\train\yolov8n_visdrone_smoke, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=42, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, tile=False, tile_overlap=0.2, time=None, tracker=ultralytics-tracker.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=2, workspace=None
+Overriding model.yaml nc=80 with nc=10
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       464  ultralytics.nn.modules.conv.Conv             [3, 16, 3, 2]                 
+  1                  -1  1      4672  ultralytics.nn.modules.conv.Conv             [16, 32, 3, 2]                
+  2                  -1  1      7360  ultralytics.nn.modules.block.C2f             [32, 32, 1, True]             
+  3                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+  4                  -1  2     49664  ultralytics.nn.modules.block.C2f             [64, 64, 2, True]             
+  5                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]               
+  6                  -1  2    197632  ultralytics.nn.modules.block.C2f             [128, 128, 2, True]           
+  7                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+  8                  -1  1    460288  ultralytics.nn.modules.block.C2f             [256, 256, 1, True]           
+  9                  -1  1    164608  ultralytics.nn.modules.block.SPPF            [256, 256, 5]                 
+ 10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 12                  -1  1    148224  ultralytics.nn.modules.block.C2f             [384, 128, 1]                 
+ 13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 15                  -1  1     37248  ultralytics.nn.modules.block.C2f             [192, 64, 1]                  
+ 16                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+ 17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 18                  -1  1    123648  ultralytics.nn.modules.block.C2f             [192, 128, 1]                 
+ 19                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 21                  -1  1    493056  ultralytics.nn.modules.block.C2f             [384, 256, 1]                 
+ 22        [15, 18, 21]  1    753262  ultralytics.nn.modules.head.Detect           [10, 16, None, [64, 128, 256]]
+Model summary: 129 layers, 3,012,798 parameters, 3,012,782 gradients, 8.2 GFLOPs
+
+Remapped 4/10 cls head rows from pretrained weights by class name
+Transferred 355/355 items from pretrained weights
+Freezing layer 'model.22.dfl.conv.weight'
+[34m[1mtrain: [0mFast image access  (ping: 0.1±0.0 ms, read: 191.6±97.9 MB/s, size: 101.5 KB)
+
+[K[34m[1mtrain: [0mScanning <DATA_ROOT>\yolo\labels\train... 16 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 16/16 278.0it/s 0.1s
+[34m[1mtrain: [0mNew cache created: <DATA_ROOT>\yolo\labels\train.cache
+[34m[1mval: [0mFast image access  (ping: 0.1±0.0 ms, read: 505.0±282.7 MB/s, size: 287.9 KB)
+
+[K[34m[1mval: [0mScanning <DATA_ROOT>\yolo\labels\val... 16 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 16/16 349.4it/s 0.0s
+[34m[1mval: [0mNew cache created: <DATA_ROOT>\yolo\labels\val.cache
+[34m[1moptimizer:[0m AdamW(lr=0.001, momentum=0.937) with parameter groups 57 weight(decay=0.0), 64 weight(decay=0.0005), 63 bias(decay=0.0)
+Using 16 train, 16 val images for fraction=16 at imgsz=640
+Using 0 dataloader workers
+Logging results to [1m.\runs\train\yolov8n_visdrone_smoke[0m
+Starting training for 1 epochs...
+Closing dataloader mosaic
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        1/1         0G      2.547      4.531       1.38        512        640: 0% ──────────── 0/2  4.3s
+[K        1/1         0G      2.438      4.739       1.41        538        640: 50% ━━━━━━────── 1/2 13.8s/it 8.4s<13.8s
+[K        1/1         0G      2.438      4.739       1.41        538        640: 100% ━━━━━━━━━━━━ 2/2 4.2s/it 8.4s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 1/1 2.9s/it 2.9s
+                   all         16       1191      0.335     0.0195    0.00178   0.000332
+
+1 epochs completed in 0.003 hours.
+Optimizer stripped from .\runs\train\yolov8n_visdrone_smoke\weights\last.pt, 6.5MB
+Optimizer stripped from .\runs\train\yolov8n_visdrone_smoke\weights\best.pt, 6.5MB
+
+Validating .\runs\train\yolov8n_visdrone_smoke\weights\best.pt...
+Ultralytics 8.4.250  Python-3.12.15 torch-2.16.0+cpu CPU (12th Gen Intel Core i5-1235U)
+Model summary (fused): 73 layers, 3,134,894 parameters, 0 gradients, 8.6 GFLOPs
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 1/1 2.2s/it 2.2s
+                   all         16       1191      0.335      0.019    0.00178   0.000332
+            pedestrian         16        257      0.011      0.171      0.016    0.00299
+                people         16        254          0          0          0          0
+               bicycle         11         24          0          0          0          0
+                   car          9        249          1          0          0          0
+                   van          7         12          1          0          0          0
+                 truck          1          1          0          0          0          0
+              tricycle         10         34          0          0          0          0
+       awning-tricycle          6         35          0          0          0          0
+                 motor         16        325          1          0          0          0
+Speed: 0.7ms preprocess, 62.1ms inference, 0.0ms loss, 58.9ms postprocess per image
+best epoch 1 / 1; best.pt -> outputs/smoke_test/training/weights/best.pt
