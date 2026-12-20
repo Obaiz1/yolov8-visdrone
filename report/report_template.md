@@ -1,7 +1,7 @@
 # Small Object Detection Using YOLOv8 — Baseline vs Fine-Tuned Model
 
 <div class="meta"><b>AI 375 Computer Vision — Assignment 02</b> · <b>Obaiz Mehmood</b> (F2023376067) · University of Management and Technology (UMT) · {{date}}<br>
-GitHub repository: {{repo_url}}</div>
+GitHub repository: {{repo_link}}</div>
 
 ## 1. Introduction and objective
 
@@ -124,7 +124,7 @@ processed per second. **Fine-tuning** = continuing the training of a pretrained 
 
 {{conclusion}}
 
-**Deliverables.** Code, executed notebook and all outputs: {{repo_url}} · Demo video: {{demo_text}}
+**Deliverables.** Code, executed notebook and all outputs: {{repo_link}} · Demo video: {{demo_text}}
 
 **References and licences.** [1] P. Zhu, L. Wen, D. Du et al., "Detection and Tracking Meet Drones Challenge," *IEEE TPAMI* 44(11), 2021 —
 VisDrone data for academic, non-commercial use (not redistributed). [2] G. Jocher, J. Qiu, A. Chaurasia, *Ultralytics YOLO* (YOLOv8),

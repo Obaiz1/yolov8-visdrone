@@ -1,10 +1,8 @@
 {
-  "generated_at": "2026-12-20T22:58:29+05:00",
+  "generated_at": "2026-12-20T23:11:20+05:00",
   "all_requirements_pass": false,
   "pending_or_failed": [
-    "Demo video 15-20 s (live webcam / camera stream)",
-    "Verified GitHub link inside the report",
-    "Published GitHub repository (verified URL)"
+    "Demo video 15-20 s (live webcam / camera stream)"
   ],
   "files": {
     ".gitignore": {
@@ -25,11 +23,11 @@
     },
     "outputs/dataset_stats.json": {
       "bytes": 12989,
-      "sha256": "5e29efb4473c3a61e26f31c97c4b42d2553b6a88a6df9e09cdbc1a2187f72e23"
+      "sha256": "87abb6807d013669232111a12b50be6405c8b21980b21941d75397bece4c7be8"
     },
     "outputs/environment.json": {
       "bytes": 630,
-      "sha256": "655aee38cd824f7f137d3c16486715e3e8e966cdb282a199db90e78a86a93926"
+      "sha256": "c8bf0139f66e3b1b58ca7468d9068677d775211250f417aefef4e8f46f3af585"
     },
     "outputs/figures/confidence_comparison.png": {
       "bytes": 97409,
@@ -101,7 +99,7 @@
     },
     "outputs/logs/preprocessing_verify_log.txt": {
       "bytes": 1242,
-      "sha256": "a737652644455cf854014fdac90a693791d18207c0d5cb325e9154ecfa0694d5"
+      "sha256": "ca424cefa23569b8544e4bfccc06c3ca76418e2eb10aede34e7494a7ab24e9e8"
     },
     "outputs/logs/smoke_train_log.txt": {
       "bytes": 8487,
@@ -161,7 +159,7 @@
     },
     "outputs/metrics/error_analysis.json": {
       "bytes": 8502,
-      "sha256": "b8a62cbd1a437cfddb5c1914d0860b44f21ad5d640fe8e72d157a1ad73f047ba"
+      "sha256": "9834324f4e394bf29397cf7c82bae9c0b0e29c36789b559470ca47e8688a6ab6"
     },
     "outputs/metrics/fine_tuned.json": {
       "bytes": 14209,
@@ -218,6 +216,10 @@
     "outputs/metrics/speed_benchmark.json": {
       "bytes": 3432,
       "sha256": "490c41f231be859670ee334d9255725fbc9bc5760e0e3bcb92877adde92a45fd"
+    },
+    "outputs/repository.json": {
+      "bytes": 469,
+      "sha256": "c5d0e59fcc7996a4c43cc70a9602bbf40fcb6329f14129ccb4c9a11d077a440d"
     },
     "outputs/samples/baseline/9999938_00000_d_0000288_baseline.jpg": {
       "bytes": 339315,
@@ -392,36 +394,36 @@
       "sha256": "e61f133a57b427b2954604f0e445530a4a489593c31b1032c008d6232887d081"
     },
     "README.md": {
-      "bytes": 3296,
-      "sha256": "72389468f063b44a0df9737285231dde78b481752bb529e2ff46f8dc4cf70ab3"
+      "bytes": 3357,
+      "sha256": "4621e3de970da6b4cfd70393b24cdf160ea03fe4a62f364ea2d81c600f0397ba"
     },
     "README.txt": {
-      "bytes": 12698,
-      "sha256": "eaab06b97dd20f4653c17226cefa4ca359000b6b8f4a51ba03d7348f32ec326d"
+      "bytes": 12683,
+      "sha256": "e252006ece8ceed49728472c3fec87970a0f2c04be679a2339e1dee3d6e8aaa3"
     },
     "report/readme_md_template.md": {
-      "bytes": 3369,
-      "sha256": "798ef35607e2ec2d25315b5c1d7e0b6be405bb48f2ec7982bbf000434b978313"
+      "bytes": 3401,
+      "sha256": "b417765ef65a67cd6e02ae489a2f30c1cf781d4d604c3417ea4f0c3db867ce49"
     },
     "report/readme_template.txt": {
       "bytes": 12464,
       "sha256": "86deb3c70dc645636dd2c41f52abc2d0228fa86256af33ea6decc9fcb0cfeb71"
     },
     "report/report_source.md": {
-      "bytes": 19094,
-      "sha256": "2f43e056a163db16d7311b3516f755acd347b3ce5c7cba1dd926b3254d8b6847"
+      "bytes": 19176,
+      "sha256": "48d7454f8231eaa8b00ac4d5851a5d5cd5974a62419ecf8d31af7dcf55bfc6c1"
     },
     "report/report_template.md": {
-      "bytes": 12368,
-      "sha256": "f114c36215f26f7051b688fb9cddcc2aea398d89ff2753515dd1ca6a11e18fd8"
+      "bytes": 12370,
+      "sha256": "b6d671755c0a775b6d1eea9c216f4c6aee6abc2c37818cfd62bb10f053535432"
     },
     "report/Technical_Report.docx": {
-      "bytes": 1050597,
-      "sha256": "b5352a1cd90c59edf8bd18aabdea7d62556647759bde97e15aabd34de079c445"
+      "bytes": 1050766,
+      "sha256": "7e5b371f28769a40f6aaab3ed88ff81060c89ade1741af83c4e2dfc2672f8b14"
     },
     "report/Technical_Report.pdf": {
-      "bytes": 1200036,
-      "sha256": "0fdccf9063d070b1317ef6a1aa438be51b8eb86976c2ea845fa3c107d2535efd"
+      "bytes": 1201591,
+      "sha256": "5b171127204c7eafc57b696a3a1f1c40c79c3fd1dd6f43fd910c4442e83d7d0c"
     },
     "report/viva_template.md": {
       "bytes": 9524,
@@ -440,8 +442,8 @@
       "sha256": "679089097dd5a6632c2bda5fa955ca2d7a69e40063b1f8478f3d4e81f71ff56f"
     },
     "src/build_report.py": {
-      "bytes": 22236,
-      "sha256": "bae69efa6b6085b4176bc72a134d31157b5eb78487ba39de1df7e3ec55fba63d"
+      "bytes": 22366,
+      "sha256": "dd6cd88e2e466fdf214f2232d676f07ee1109807edd4912c44f62b9bd6423a63"
     },
     "src/common.py": {
       "bytes": 10516,
@@ -476,20 +478,20 @@
       "sha256": "230b7b95c1e3fb5fe6835c9f75d5d22fd0fe583210c9480a66339e6c678326f9"
     },
     "src/verify_submission.py": {
-      "bytes": 21775,
-      "sha256": "bab88a62741f4cc68aa12b3dec70b3a0f0c9dc1d59af913c5e8f2c52912bba3c"
+      "bytes": 21870,
+      "sha256": "00e3082735f689e6153ac50e02aafb724650cbb2573a2985ea49545305b4d98a"
     },
     "src/visualize.py": {
       "bytes": 22947,
       "sha256": "cef265afff8dd4ee7ff5681c01cb6c3f65e0e5cfcab582eb1f78364331ed8ef2"
     },
     "STATUS.md": {
-      "bytes": 8004,
-      "sha256": "6cc943a57fcab1d3fed0aba3e3bd23332e77e2cb6a3098b429271584741237a5"
+      "bytes": 7759,
+      "sha256": "182f768b40bbb4fa096fa83cd2ab819de5b0aa36631ab22b251abfe9cce70574"
     },
     "SUBMISSION_CHECKLIST.md": {
-      "bytes": 5130,
-      "sha256": "ee7ad26704af1828a2c2b3ed1e611c4e14d44ebc81eb2b46cf3a5d146aefc647"
+      "bytes": 5027,
+      "sha256": "4a451bfa6b8d21f99bfc059d3e947a834172f587928885c089b3a59b6ef7cb59"
     },
     "tests/test_common.py": {
       "bytes": 2618,
@@ -512,8 +514,8 @@
       "sha256": "4167fcb16f5111c40ed816bd7a9fd19cc7fcccde9f565e6b5d1dab2a8492cb9a"
     },
     "tools/build_notebook.py": {
-      "bytes": 11676,
-      "sha256": "71f1e03f46c2a16f10b1546237e6cdcf243bb13f9208181cca9d3ac2ce51beab"
+      "bytes": 11992,
+      "sha256": "07e6e6fbcb0220c17905b3188a23cc335f352cd98f119871888e8885d275c75a"
     },
     "tools/redact_paths.py": {
       "bytes": 3124,
@@ -528,8 +530,8 @@
       "sha256": "b2b1006cffcb61d4f396867cd53d74c288ce378fb82edf94828b8aae4ddd13d9"
     },
     "YOLOv8_VisDrone_Assignment.ipynb": {
-      "bytes": 4838861,
-      "sha256": "73a900e982351a4bbeff1ab641689b6d9a54bfc16465f93c5b4d6cde2e630ef5"
+      "bytes": 4838644,
+      "sha256": "e85f8bb6b148bb87764b5646dae935d7284c3b0e01ddeb3a93edffcb50b513a8"
     }
   }
 }

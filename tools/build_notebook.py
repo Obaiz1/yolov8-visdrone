@@ -3,12 +3,23 @@
 python tools/build_notebook.py   -> writes the notebook WITHOUT outputs; execute it with
 python tools/run_notebook.py     -> executes it in place so the real outputs are retained.
 """
+import json
 from pathlib import Path
 
 import nbformat as nbf
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO_URL = "https://github.com/Obaiz1/cv-assignment-02-yolov8-visdrone"  # used only when running in Colab
+# used only when running in Colab: the verified URL of the published repository (outputs/repository.json)
+_REPO_JSON = ROOT / "outputs" / "repository.json"
+REPO_URL = json.loads(_REPO_JSON.read_text(encoding="utf-8")).get("verified_url") if _REPO_JSON.exists() else None
+REPO_DIR = REPO_URL.rstrip("/").rsplit("/", 1)[-1] if REPO_URL else ROOT.name  # folder that `git clone` creates
+if REPO_URL:
+    COLAB_GET_CODE = f"""    # this project's public GitHub repository
+    if not Path("{REPO_DIR}").exists():
+        subprocess.run(["git", "clone", "{REPO_URL}"], check=True)
+    os.chdir("{REPO_DIR}")"""
+else:
+    COLAB_GET_CODE = """    raise RuntimeError("the repository is not published yet: upload the project folder to Colab instead")"""
 
 cells = []
 
@@ -49,11 +60,7 @@ from pathlib import Path
 
 IN_COLAB = "google.colab" in sys.modules
 if IN_COLAB:
-    # this project's GitHub repository (not yet published when this notebook was executed - see STATUS.md;
-    # change the URL if the repository is published under another name)
-    if not Path("cv-assignment-02-yolov8-visdrone").exists():
-        subprocess.run(["git", "clone", "{REPO_URL}"], check=True)
-    os.chdir("cv-assignment-02-yolov8-visdrone")
+{COLAB_GET_CODE}
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "ultralytics==8.4.250", "pycocotools", "imageio-ffmpeg",
                     "pypdf", "Markdown", "python-docx"], check=True)
 else:

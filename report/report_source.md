@@ -1,7 +1,7 @@
 # Small Object Detection Using YOLOv8 — Baseline vs Fine-Tuned Model
 
 <div class="meta"><b>AI 375 Computer Vision — Assignment 02</b> · <b>Obaiz Mehmood</b> (F2023376067) · University of Management and Technology (UMT) · 2026-12-20<br>
-GitHub repository: PENDING — repository not yet published (see STATUS.md)</div>
+GitHub repository: <a href="https://github.com/Obaiz1/yolov8-visdrone">https://github.com/Obaiz1/yolov8-visdrone</a></div>
 
 ## 1. Introduction and objective
 
@@ -134,7 +134,7 @@ In the 6 sample images (2 sparse, 2 medium, 2 crowded; chosen from annotation co
 
 Fine-tuning the COCO-pretrained YOLOv8n on only 1,000 VisDrone images for 10 CPU epochs clearly improved detection on the held-out test-dev set: mAP@0.5 0.061 → 0.216, mAP@0.5:0.95 0.033 → 0.121, recall 0.069 → 0.259 and small-object AP 0.009 → 0.038, while precision stayed about the same (0.727 → 0.717) and the speed stayed the same. Adapting the detector to the drone viewpoint is therefore the most important step for small objects, even with little data and compute. The absolute small-object scores are still low. The next steps would be training on the full training set on a GPU for more epochs with mosaic augmentation, a larger input (1024–1280 px) or image tiling (cutting each image into overlapping crops), and a larger model or an extra high-resolution (P2) detection head.
 
-**Deliverables.** Code, executed notebook and all outputs: PENDING — repository not yet published (see STATUS.md) · Demo video: PENDING — the live demo must be recorded on the student's machine with `python src/demo.py --source 0 --duration 18` (see STATUS.md).
+**Deliverables.** Code, executed notebook and all outputs: <a href="https://github.com/Obaiz1/yolov8-visdrone">https://github.com/Obaiz1/yolov8-visdrone</a> · Demo video: PENDING — the live demo must be recorded on the student's machine with `python src/demo.py --source 0 --duration 18` (see STATUS.md).
 
 **References and licences.** [1] P. Zhu, L. Wen, D. Du et al., "Detection and Tracking Meet Drones Challenge," *IEEE TPAMI* 44(11), 2021 —
 VisDrone data for academic, non-commercial use (not redistributed). [2] G. Jocher, J. Qiu, A. Chaurasia, *Ultralytics YOLO* (YOLOv8),

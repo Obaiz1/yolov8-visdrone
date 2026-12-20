@@ -1,7 +1,7 @@
 SMALL OBJECT DETECTION USING YOLOv8 - BASELINE vs FINE-TUNED MODEL
 AI 375 Computer Vision - Assignment 02
 Student: Obaiz Mehmood (F2023376067), University of Management and Technology (UMT)
-GitHub repository: PENDING — repository not yet published (see STATUS.md)
+GitHub repository: https://github.com/Obaiz1/yolov8-visdrone
 (Generated from the experiment output files by src/build_report.py on 2026-12-20.)
 
 ======================================================================

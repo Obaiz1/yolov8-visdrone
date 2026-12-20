@@ -2,6 +2,8 @@
 
 **AI 375 Computer Vision — Assignment 02** · Obaiz Mehmood (F2023376067) · University of Management and Technology (UMT)
 
+**Repository:** {{repo_url}}
+
 Does fine-tuning YOLOv8n on drone imagery help it find **small, crowded objects**? This project compares
 the original COCO-pretrained `yolov8n.pt` (baseline, no VisDrone training) with a separate copy of the same
 checkpoint fine-tuned on VisDrone2019-DET, on the **same {{n_test}} test-dev images** with one shared evaluator.

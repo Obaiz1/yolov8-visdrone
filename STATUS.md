@@ -24,7 +24,10 @@ The automatically verified list of every requirement is [`SUBMISSION_CHECKLIST.m
 | Graphs and same-image comparisons (GT, baseline, fine-tuned) | `outputs/figures/`, `outputs/samples/` |
 | Technical report (5 pages, plus an editable DOCX), README.txt, README.md, viva notes — every number filled in from the result files | `report/Technical_Report.pdf`, `README.txt`, `README.md`, `VIVA_PREPARATION.md` |
 | Notebook executed with its real outputs | `YOLOv8_VisDrone_Assignment.ipynb` |
-| Local Git repository, work committed locally (nothing pushed) | `.git/` (`git log`) |
+| Public GitHub repository created with Obaiz's permission and pushed: **<https://github.com/Obaiz1/yolov8-visdrone>**. Verified after publishing: GitHub reports it public, the page, report and README open without login, and the pushed commit equals the local one. The link is in the report, README.txt and README.md | `outputs/repository.json` |
+
+The VisDrone images and the downloaded `yolov8n.pt` are not in the repository (dataset licence, `.gitignore`); `best.pt` and a few
+sample detections drawn on test images are (see `THIRD_PARTY_NOTICES.md`).
 
 ## 2. Pending — needs Obaiz
 
@@ -47,21 +50,17 @@ python src/verify_submission.py
   `python src/demo.py --source <file-or-URL> --duration 18 --source-label "prerecorded video, replayed in real time"`.
   Do not describe such a recording as a live webcam.
 
-### 2.2 GitHub repository — not published yet
+After recording, commit and push the new files so the repository has the demo too:
 
-Creating or pushing a repository needs your permission. After the repository is pushed and the link opens in a browser:
+```text
+git add -A
+git commit -m "Add demo video"
+git push
+```
 
-1. create `outputs/repository.json` containing `{"verified_url": "https://github.com/<account>/cv-assignment-02-yolov8-visdrone"}`;
-2. run `python src/build_report.py` (puts the link into the report, README.txt and README.md) and `python src/verify_submission.py`;
-3. commit and push these updated files.
+### 2.2 Final ZIP
 
-The VisDrone images and the downloaded `yolov8n.pt` are not in the repository (dataset licence, `.gitignore`); `best.pt` is.
-The notebook's Colab cell clones `https://github.com/Obaiz1/cv-assignment-02-yolov8-visdrone`. That address does not exist
-until you publish the repository; if you use another name, change `REPO_URL` in `tools/build_notebook.py` and rebuild the notebook.
-
-### 2.3 Final ZIP
-
-`submission/F2023376067_Obaiz_Mehmood_CV_Assignment02_DRAFT.zip` is a draft because of 2.1 and 2.2. When both are done,
+`submission/F2023376067_Obaiz_Mehmood_CV_Assignment02_DRAFT.zip` is a draft only because of 2.1. Once the demo exists,
 `python src/verify_submission.py` rebuilds it without `_DRAFT` (only if every requirement passes).
 
 The ZIP holds exactly the files git versions (so `.gitignore` keeps the dataset, downloaded weights, caches and secrets out) plus

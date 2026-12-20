@@ -189,6 +189,7 @@ def collect() -> dict:
     repo = OUTPUTS / "repository.json"
     v["repo_url"] = load_json(repo)["verified_url"] if repo.exists() and load_json(repo).get("verified_url") else \
         "PENDING — repository not yet published (see STATUS.md)"
+    v["repo_link"] = f'<a href="{v["repo_url"]}">{v["repo_url"]}</a>' if v["repo_url"].startswith("https://") else v["repo_url"]
     demo = OUTPUTS / "demo" / "Demo_Video_info.json"
     if demo.exists():
         d = load_json(demo)

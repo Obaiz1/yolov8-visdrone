@@ -319,9 +319,10 @@ def main() -> None:
         for old in out_dir.glob("*.zip"):
             old.unlink()
         name = "F2023376067_Obaiz_Mehmood_CV_Assignment02" + ("" if all_pass else "_DRAFT") + ".zip"
+        zip_root = url.rstrip("/").rsplit("/", 1)[-1] if url else PROJECT_ROOT.name  # same folder name as a `git clone`
         with zipfile.ZipFile(out_dir / name, "w", zipfile.ZIP_DEFLATED) as z:
             for p in sorted(set(deliver) | {OUTPUTS / "submission_manifest.json"}):
-                z.write(p, Path("cv-assignment-02-yolov8-visdrone") / p.relative_to(PROJECT_ROOT))
+                z.write(p, Path(zip_root) / p.relative_to(PROJECT_ROOT))
         print(f"\nZIP: submission/{name} ({(out_dir / name).stat().st_size / 1e6:.1f} MB)", "- DRAFT (items pending)" if not all_pass else "")
 
 
